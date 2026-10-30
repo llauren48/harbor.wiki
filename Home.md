@@ -7,8 +7,8 @@
 * 10.30 就要完成软件设计 + 组内串讲。
 
 评审建议：
-1.风险点：评估Docker运行时是否能与官方方式对齐
-2.评估scaffold agent是否能基于terminus-2实现
-3.不在benchmark上实现summarizers，在harbor侧输出归一化
-4.补充详细的用例设计
-5.详设格式参考github上issue格式
+1. 风险点：评估Docker运行时是否能与官方方式对齐
+2. 评估scaffold agent是否能基于terminus-2实现
+3. 不在benchmark上实现summarizers，在harbor侧输出归一化
+4. 补充详细的用例设计
+5. 详设格式参考github上issue格式
