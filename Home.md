@@ -12,3 +12,6 @@
 3. 不在benchmark上实现summarizers，在harbor侧输出归一化
 4. 补充详细的用例设计
 5. 详设格式参考github上issue格式
+
+https://github.com/ivanbao9783/ivanbao9783.github.io/blob/main/_posts/2026-10-12-automationbench-effort-regression.md
+https://claude.dev/blog/spending-your-effort/
