@@ -24,5 +24,6 @@ https://claude.dev/blog/spending-your-effort/
 ### 失败案例分析
 <img width="983" height="800" alt="image" src="https://github.com/user-attachments/assets/93af427a-e67a-4996-8d0d-6066b2ded792" />
 
-
+100turns+384K
+<img width="1103" height="428" alt="image" src="https://github.com/user-attachments/assets/fc525059-a940-4957-a6c8-4aeedf17efce" />
 
