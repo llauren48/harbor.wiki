@@ -18,12 +18,12 @@ https://claude.dev/blog/spending-your-effort/
 
 ## 2026/11/3 测评结果
 200turns结果 对比第一次25turns 有明显提升到55.33（+11.2pp） 但对比官方60.5还差~5pp
-<img width="1069" height="551" alt="image" src="https://github.com/user-attachments/assets/a206c8d4-76c0-42fe-8325-0401d7972234" />
-<img width="1280" height="1131" alt="image" src="https://github.com/user-attachments/assets/98761ca9-488c-4eca-be34-b35bdfad6b7c" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/a206c8d4-76c0-42fe-8325-0401d7972234" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/98761ca9-488c-4eca-be34-b35bdfad6b7c" />
 
 ### 失败案例分析
-<img width="983" height="800" alt="image" src="https://github.com/user-attachments/assets/93af427a-e67a-4996-8d0d-6066b2ded792" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/93af427a-e67a-4996-8d0d-6066b2ded792" />
 
 100turns+384K
-<img width="1103" height="428" alt="image" src="https://github.com/user-attachments/assets/fc525059-a940-4957-a6c8-4aeedf17efce" />
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/fc525059-a940-4957-a6c8-4aeedf17efce" />
 
