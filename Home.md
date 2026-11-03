@@ -28,6 +28,6 @@ https://claude.dev/blog/spending-your-effort/
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/fc525059-a940-4957-a6c8-4aeedf17efce" />
 
 ### 100turns+384K+max thinking (符合验收标准)
-<img width="400" height="150" alt="image" src="https://github.com/user-attachments/assets/a7e44195-ce55-40f1-b34e-0a063ad88a6d" />
-<img width="300" height="100" alt="image" src="https://github.com/user-attachments/assets/08d14f07-769b-4416-a05e-e55130843d13" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/a7e44195-ce55-40f1-b34e-0a063ad88a6d" />
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/08d14f07-769b-4416-a05e-e55130843d13" />
 
