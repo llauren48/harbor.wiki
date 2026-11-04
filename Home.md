@@ -16,6 +16,12 @@
 https://github.com/ivanbao9783/ivanbao9783.github.io/blob/main/_posts/2026-10-12-automationbench-effort-regression.md
 https://claude.dev/blog/spending-your-effort/
 
+## 2026/11/4 测评结果 (可验收)
+平均值 59.89pp (60.5pp +-1pp)
+测三次 api+100turns+max thinking+max_tokens 64K 
+<img width="600" height="150" alt="image" src="https://github.com/user-attachments/assets/2632294e-c55a-4987-8530-95eb31189403" />
+<img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/49d9929f-df2e-4979-9876-48148af1de03" />
+
 ## 2026/11/3 测评结果
 200turns结果 对比第一次25turns 有明显提升到55.33（+11.2pp） 但对比官方60.5还差~5pp
 <img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/a206c8d4-76c0-42fe-8325-0401d7972234" />
