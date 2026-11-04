@@ -1,5 +1,3 @@
-https://st8tp3ajl0df3n8b8l8qu.apigateway-cn-beijing.volceapi.com/v1
-
 支持AutomationBench
 * 11.12 B030版本发布
 * 11.10 就要约测试串讲（约测试只能是周二或周四）
